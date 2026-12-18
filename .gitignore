@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Entornos virtuales
+.env
+.venv/
+venv/
+ENV/
+
+# Cachés de herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cobertura
+htmlcov/
+.coverage
+.coverage.*
+
+# Logs
+*.log
+
+# Informes generados
+reports/*.json
+reports/*.sarif
+reports/*.html
+!reports/.gitkeep
